@@ -1,0 +1,17 @@
+# Generated repository (contains its own .git)
+generated-activity/
+activity.jsonl
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.mypy_cache/
+.ruff_cache/
+.pytest_cache/
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
